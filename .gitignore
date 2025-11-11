@@ -1,52 +1,60 @@
-# Byte-compiled / optimized / DLL files
+﻿# Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[cod]
 *$py.class
 
-# Visual Studio Code files
-.vscode
-.vs
+# C extensions
+*.so
 
-# PyCharm files
-.idea
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
 
-# Eclipse Project settings
-*.*project
-.settings
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
 
-# Sublime Text settings
-*.sublime-workspace
-*.sublime-project
-
-# Editor temporaries
-*.swn
-*.swo
-*.swp
-*.swm
-*~
-
-# IPython notebook checkpoints
-.ipynb_checkpoints
-
-# macOS dir files
-.DS_Store
-
-exp
-data
-raw_wav
-tensorboard
-**/*build*
-
-# Clangd files
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
 .cache
-compile_commands.json
+nosetests.xml
+coverage.xml
+*,cover
 
-# train/inference files
-*.wav
-*.m4a
-*.aac
-*.pt
-pretrained_models/*
-*_pb2_grpc.py
-*_pb2.py
-*.tar
+# Virtualenv
+.env
+.venv/
+env/
+venv/
+ENV/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
